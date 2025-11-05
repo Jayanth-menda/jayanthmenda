@@ -49,14 +49,14 @@
 ## 📈 GitHub Stats  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jayanthmenda&show_icons=true&theme=tokyonight" alt="Jayanth's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayanthmenda&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jayanth-menda&show_icons=true&theme=tokyonight" alt="Jayanth's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayanth-menda&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
 </p>
 
 ---
 
 ## 🗓️ Contribution Graph  
-![Jayanth's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jayanthmenda&bg_color=1a1b27&color=38bdae&line=70a5fd&point=ffffff&area=true&hide_border=true)
+![Jayanth's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jayanth-menda&bg_color=1a1b27&color=38bdae&line=70a5fd&point=ffffff&area=true&hide_border=true)
 
 ---
 
